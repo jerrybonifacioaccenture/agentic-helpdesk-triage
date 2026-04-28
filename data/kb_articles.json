@@ -1,0 +1,167 @@
+{
+  "articles": [
+    {
+      "id": "KB-001",
+      "title": "How to Reset Your Password",
+      "category": "access",
+      "content": "If you've forgotten your password, use the self-service password reset portal at https://selfservice.company.internal. Click 'Forgot Password', answer your security questions, and set a new password. Password must be 12+ chars, include uppercase, number, and special char. Valid for 30 days.",
+      "resolution_steps": [
+        "Visit https://selfservice.company.internal",
+        "Click 'Forgot Password'",
+        "Answer 2 security questions",
+        "Set new password (min 12 chars, 1 upper, 1 number, 1 special)",
+        "Log in with new password"
+      ],
+      "auto_resolvable": true,
+      "tags": ["password", "reset", "self-service", "access", "account"]
+    },
+    {
+      "id": "KB-002",
+      "title": "Password Reset for Admin Accounts",
+      "category": "security",
+      "content": "Admin and privileged accounts (database admins, domain admins, root users) cannot be reset via self-service portal. Contact the Security team at security@company.internal or ext. 4242 for manual reset. Requires manager approval and 2FA verification.",
+      "resolution_steps": [
+        "Email security@company.internal with ticket ID",
+        "Provide manager approval email",
+        "Complete 2FA verification",
+        "Security team resets password and emails temporary pwd",
+        "Change temporary password on first login"
+      ],
+      "auto_resolvable": false,
+      "tags": ["password", "admin", "privileged", "security", "manual"]
+    },
+    {
+      "id": "KB-003",
+      "title": "Temporary Password for New Hire / Onboarding",
+      "category": "access",
+      "content": "New hires receive a temporary password via email during onboarding. First login to any company system will prompt password change. If you don't see the email, check spam folder or contact IT Onboarding at onboarding@company.internal.",
+      "resolution_steps": [
+        "Check email (including spam) for temporary password",
+        "Log in to company portal with temp password",
+        "System will prompt 'Change password on first login'",
+        "Set permanent password",
+        "Log out and log in with new password"
+      ],
+      "auto_resolvable": true,
+      "tags": ["password", "new hire", "onboarding", "temporary", "access"]
+    },
+    {
+      "id": "KB-004",
+      "title": "Network Outage Troubleshooting: Cannot Connect to Ethernet/WiFi",
+      "category": "network",
+      "content": "If your device cannot connect to the network, follow these steps: (1) restart your device, (2) check if others on your floor can connect (if not, it's a floor-wide issue, escalate to Network team), (3) verify Ethernet/WiFi switch is ON, (4) forget and rejoin WiFi network, (5) if still no connection after 15 min, contact Network team.",
+      "resolution_steps": [
+        "Restart computer or laptop",
+        "Check if other devices on same network can connect",
+        "Verify Ethernet/WiFi hardware switch is enabled",
+        "For WiFi: forget network, then rejoin and re-enter password",
+        "Wait 2-3 minutes for DHCP to assign IP",
+        "Test connectivity by pinging 8.8.8.8 or visiting google.com"
+      ],
+      "auto_resolvable": true,
+      "tags": ["network", "connectivity", "ethernet", "wifi", "troubleshoot"]
+    },
+    {
+      "id": "KB-005",
+      "title": "Major Network Outage: East Coast Data Center",
+      "category": "network",
+      "content": "INCIDENT: East Coast data center (locations: NYC, Boston, Philly) experiencing major network outage. Estimated impact: 500+ users unable to access email, file shares, and internal tools. Expected duration: 2-4 hours. Network team is investigating. Updates every 30 min at https://status.company.internal. Workaround: use VPN from home if available, or wait for recovery.",
+      "resolution_steps": [
+        "Do NOT restart your device (may lose unsaved work)",
+        "Check https://status.company.internal for live updates",
+        "If working remotely, use VPN to access resources",
+        "If in office: go to break room, contact your manager",
+        "Network team will send all-hands update when resolved"
+      ],
+      "auto_resolvable": false,
+      "tags": ["network", "outage", "incident", "east coast", "data center"]
+    },
+    {
+      "id": "KB-006",
+      "title": "VPN Connection Setup and Troubleshooting",
+      "category": "network",
+      "content": "To access company resources remotely, install the VPN client from https://vpn.company.internal/download. Windows: run installer, macOS: double-click .pkg, Linux: follow CLI instructions. Open VPN client, select 'Company', enter username and password, click Connect. If connection fails, verify you're using the latest VPN client version and that your password is current.",
+      "resolution_steps": [
+        "Download VPN client from https://vpn.company.internal/download",
+        "Run installer for your OS",
+        "Open VPN client application",
+        "Select 'Company' profile",
+        "Enter username (first.last@company) and password",
+        "Click Connect, wait for 'Connected' status",
+        "Test by accessing intranet: https://intranet.company.internal"
+      ],
+      "auto_resolvable": true,
+      "tags": ["vpn", "remote access", "network", "connectivity"]
+    },
+    {
+      "id": "KB-007",
+      "title": "Printer Connectivity and Print Queue Reset",
+      "category": "hardware",
+      "content": "If your print jobs are stuck or printer doesn't respond: (1) verify printer is powered on and on the same network, (2) restart your device, (3) clear print queue (Windows: Settings > Devices > Printers > Clear queue; Mac: System Prefs > Printers > Delete job), (4) if issue persists, contact IT Hardware team.",
+      "resolution_steps": [
+        "Power off printer, wait 30 sec, power back on",
+        "Check that printer and your device are on same WiFi/Ethernet",
+        "On your device: open printer settings, find stuck print jobs, delete them",
+        "Restart your device",
+        "Try printing a test page",
+        "If still stuck, restart print spooler service (IT can help)"
+      ],
+      "auto_resolvable": true,
+      "tags": ["printer", "hardware", "print queue", "connectivity"]
+    },
+    {
+      "id": "KB-008",
+      "title": "Access Request: New Software or Permission",
+      "category": "access",
+      "content": "To request access to a new software, SaaS app, or file share: submit a request via https://access.company.internal with the software name, business justification, and manager approval. Your manager must approve within 48 hours. Once approved, IT Access team provisions account within 24 hours. You'll receive confirmation email with login details.",
+      "resolution_steps": [
+        "Go to https://access.company.internal",
+        "Click 'New Access Request'",
+        "Select software/resource name from dropdown",
+        "Provide business justification (1-2 sentences)",
+        "Enter manager email",
+        "Submit request",
+        "Wait for manager approval (up to 48h)",
+        "Wait for IT provisioning (up to 24h after approval)",
+        "Receive confirmation email with credentials"
+      ],
+      "auto_resolvable": false,
+      "tags": ["access", "permission", "software", "request", "approval"]
+    },
+    {
+      "id": "KB-009",
+      "title": "Data Breach Response & Incident Reporting",
+      "category": "security",
+      "content": "CRITICAL: If you suspect a data breach, security incident, or unauthorized access: (1) DO NOT delete logs or evidence, (2) DO NOT share details outside of IT/Security teams, (3) immediately contact Security at security@company.internal (ext. 4242) or call +1-800-SECURITY (4) provide details: what was accessed, when, by whom if known. Security team will investigate, notify Legal/Compliance, and initiate incident response.",
+      "resolution_steps": [
+        "STOP using the affected system/device",
+        "DO NOT delete any files or logs",
+        "Immediately email security@company.internal with: incident description, systems affected, time of discovery",
+        "Call ext. 4242 if urgent (after hours)",
+        "Security team will contact you within 30 min",
+        "Comply with Security team's investigation requests",
+        "Do NOT discuss externally until cleared by Legal"
+      ],
+      "auto_resolvable": false,
+      "tags": ["security", "breach", "incident", "critical", "compliance"]
+    },
+    {
+      "id": "KB-010",
+      "title": "Account Permissions: Add User to Shared Folder or Group",
+      "category": "access",
+      "content": "To grant a colleague access to a shared folder or distribution group, submit an Access Request at https://access.company.internal. Specify the folder/group name and recipient username. Your manager must approve. IT Access team processes requests within 24 hours. Do NOT grant access directly (only IT and folder owners can do this).",
+      "resolution_steps": [
+        "Go to https://access.company.internal",
+        "Click 'Add User to Group/Folder'",
+        "Search for folder or group name",
+        "Enter colleague's username or email",
+        "Provide business justification",
+        "Get manager approval",
+        "IT Access team processes (24h)",
+        "Recipient receives access confirmation"
+      ],
+      "auto_resolvable": false,
+      "tags": ["access", "permission", "group", "folder", "sharing"]
+    }
+  ]
+}

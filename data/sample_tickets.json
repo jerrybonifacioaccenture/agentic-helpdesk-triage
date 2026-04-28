@@ -1,0 +1,74 @@
+{
+  "tickets": [
+    {
+      "ticket_id": "S-001",
+      "user_id": "U-200",
+      "user_name": "Maria Santos",
+      "user_role": "employee",
+      "subject": "Forgot my password",
+      "body": "I forgot my password and can't log in. Please help me reset it so I can access my email.",
+      "channel": "web",
+      "submitted_at": "2026-04-28T10:00:00Z"
+    },
+    {
+      "ticket_id": "S-002",
+      "user_id": "U-103",
+      "user_name": "David Lee",
+      "user_role": "vip",
+      "subject": "Cannot access email - CFO meeting in 1 hour",
+      "body": "My email is down. I need access immediately for a board meeting. This is urgent.",
+      "channel": "phone",
+      "submitted_at": "2026-04-28T11:00:00Z"
+    },
+    {
+      "ticket_id": "S-003",
+      "user_id": "U-201",
+      "user_name": "James Wilson",
+      "user_role": "employee",
+      "subject": "Entire office can't connect to internet",
+      "body": "We're experiencing a complete network outage. No one on the 3rd floor can access the internet or internal resources. This is affecting 50+ employees.",
+      "channel": "email",
+      "submitted_at": "2026-04-28T09:30:00Z"
+    },
+    {
+      "ticket_id": "S-004",
+      "user_id": "U-202",
+      "user_name": "Patricia Brown",
+      "user_role": "employee",
+      "subject": "I need help with my laptop",
+      "body": "My laptop is acting weird. I don't know what's wrong. Can someone help me?",
+      "channel": "slack",
+      "submitted_at": "2026-04-28T12:15:00Z"
+    },
+    {
+      "ticket_id": "S-005",
+      "user_id": "U-203",
+      "user_name": "Robert Chen",
+      "user_role": "manager",
+      "subject": "Possible data breach: Employee forwarded phishing email",
+      "body": "A user forwarded us a suspicious email that asked them to click a link and confirm their password. They didn't click but we're concerned this could be a phishing attack targeting our company. We need the security team to investigate immediately.",
+      "channel": "email",
+      "submitted_at": "2026-04-28T13:45:00Z"
+    },
+    {
+      "ticket_id": "S-006",
+      "user_id": "U-204",
+      "user_name": "Lisa Johnson",
+      "user_role": "employee",
+      "subject": "Need VPN access for remote work",
+      "body": "I need to set up VPN to work from home. I'm new to the company and haven't configured it yet. What do I need to do?",
+      "channel": "email",
+      "submitted_at": "2026-04-28T14:20:00Z"
+    },
+    {
+      "ticket_id": "S-007",
+      "user_id": "U-205",
+      "user_name": "Michael Zhang",
+      "user_role": "employee",
+      "subject": "URGENT: Production database down - losing $5k/min",
+      "body": "The production database went down 10 minutes ago. We're unable to process customer transactions. Estimated loss: $5,000 per minute. Customer-facing services are offline. This is a critical incident.",
+      "channel": "phone",
+      "submitted_at": "2026-04-28T15:00:00Z"
+    }
+  ]
+}
